@@ -1,0 +1,28 @@
+[package]
+name = "const-fn-specialization"
+description = "Attribute macro for writing a const fn together with a faster non-const specialization"
+keywords = ["const", "const-fn", "specialization", "macro", "no-std"]
+categories = ["rust-patterns", "development-tools", "no-std::no-alloc"]
+repository = "https://github.com/nazar-pc/const-fn-specialization"
+homepage = "https://github.com/nazar-pc/const-fn-specialization"
+license = "0BSD"
+version = "0.1.0"
+authors = ["Nazar Mokrynskyi <nazar@mokrynskyi.com>"]
+edition = "2024"
+readme = "README.md"
+include = [
+    "/src",
+    "/tests",
+    "/Cargo.toml",
+    "/CHANGELOG.md",
+    "/README.md",
+]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[dependencies]
+const-fn-specialization-macro = { workspace = true }
+
+[lints]
+workspace = true
